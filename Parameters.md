@@ -1,4 +1,4 @@
-Of the module functions which can be used to solve robust OCS using HiGHS or Gurobi, parameters are common.
+Of the module functions which can be used to solve robust OCS using HiGHS or Gurobi, parameters are common. If anything here is unclear, please do [open an issue](https://github.com/Foggalong/RobustOCS/issues).
 
 ## Problem Variables
 
