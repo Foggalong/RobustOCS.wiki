@@ -1,3 +1,5 @@
+The mathematical models used for these problems might seem a little opaque, which in turn might make the module difficult to use. Here we've attempted to explain top-level what's going, though if anything here is unclear please do [open an issue](https://github.com/Foggalong/RobustOCS/issues).
+
 ## Definitions
 
 In a breeding programme, optimal contribution selection (OCS) asks how much the $i^{\text{th}}$ candidate in a cohort should contribute to the next generation ($w_i$), given their own expected breeding value ($\mu_i$) and relationship to the $j^{\text{th}}$ candidate ($\sigma_{ij}$). If we denote the vector of optimal contributions by $\mathbf{w}$ (with entries summing to one), the problem is formulated as
