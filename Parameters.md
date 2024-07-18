@@ -18,7 +18,7 @@ Name | Symbol | Notes
 `lower_bound` | $\mathbf{l}$ | Lower bound on the proportion each candidate can contribute, so $0\leq l_i \leq u_i \leq 1$.
 
 RobustOCS doesn't support passing arbitrary linear constraints $A\mathbf{w} = \mathbf{b}$ at this time.
- 
+
 ## Control Variables
 
 In addition, there are parameters which control the running of the optimization tools themselves.

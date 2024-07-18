@@ -32,7 +32,7 @@ $$
     \text{ subject to }\quad
     \sum_{i\in\mathcal{S}} w_i = \frac{1}{2},~
     \sum_{i\in\mathcal{D}} w_i = \frac{1}{2}.
-$$ 
+$$
 
 This can be done using conic programming by converting it to the form
 
