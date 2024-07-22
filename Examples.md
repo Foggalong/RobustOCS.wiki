@@ -9,7 +9,7 @@ $$
         1 & 0 \\
         0 & 1
     \end{bmatrix},\quad\
-    \bar{\mu} = \begin{bmatrix}
+    \boldsymbol{\bar{\mu}} = \begin{bmatrix}
          1 \\
          2
     \end{bmatrix},\quad\
@@ -38,7 +38,7 @@ $$
                 0 & 0 & 1 & 0 \\
                 0 & 0 & 0 & 1
              \end{bmatrix},\quad\
-    \bar{\mu} = \begin{bmatrix} 1 \\ 1 \\ 2 \\ 2  \end{bmatrix},\quad\
+    \boldsymbol{\bar{\mu}} = \begin{bmatrix} 1 \\ 1 \\ 2 \\ 2  \end{bmatrix},\quad\
     \Omega = \begin{bmatrix}
                 \frac{1}{9} & 0 & 0 & 0 \\
                 0 & \frac{1}{9} & 0 & 0 \\
@@ -99,7 +99,7 @@ which aligns with what we proposed may happen before beginning.
 
 ### Checking
 
-Finally, we can use explore how close our $z\geq \sqrt{w^{T}\Omega w}$ constraint (see modelling) came to equality.
+Finally, we can use explore how close our $z\geq \sqrt{\mathbf{w}^{T}\Omega \mathbf{w}}$ constraint (see [modelling](https://github.com/Foggalong/RobustOCS/wiki/Modelling)) came to equality.
 
 ```python
 if not robustocs.check_uncertainty_constraint(z_rbs, w_rbs, omega, debug=True):
