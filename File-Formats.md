@@ -1,8 +1,8 @@
-RobustOCS works with a standard set of file formats to read in problem data. These can be generated through the [AlphaSimR](https://github.com/gaynorr/AlphaSimR) package for simulation experiments.
+RobustOCS works with a standard set of file formats to read in problem data. These can be generated through the [AlphaSimR](https://github.com/gaynorr/AlphaSimR) package for simulation experiments. If anything here is unclear, please do [open an issue](https://github.com/Foggalong/RobustOCS/issues/new?assignees=&labels=documentation&projects=&template=documentation.md&title=).
 
 ## File Descriptions
 
-Below are file descriptions for each of the problem variables, using the [toy $n = 4$ problem](https://github.com/Foggalong/RobustOCS/wiki/Examples) as an example. All files have the standard text file `.txt` extension unless specified otherwise.
+Below are file descriptions for each of the problem variables, using the [toy _n_ = 4 problem](https://github.com/Foggalong/RobustOCS/wiki/Examples) as an example. All files have the standard text file `.txt` extension unless specified otherwise.
 
 ### Candidate Sexes (_S_, _D_)
 
