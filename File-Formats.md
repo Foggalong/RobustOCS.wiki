@@ -4,15 +4,22 @@ RobustOCS works with a standard set of file formats to read in problem data. The
 
 Below are file descriptions for each of the problem variables, using the [toy $n = 4$ problem](https://github.com/Foggalong/RobustOCS/wiki/Examples) as an example. All files have the standard text file `.txt` extension unless specified otherwise.
 
-### Candidate Sexes ($\mathcal{S, D}$)
+### Candidate Sexes (_S_, _D_)
 
-The sex of each candidate in the cohort is stored in a [space-separated values files](https://en.wikipedia.org/wiki/Delimiter-separated_values). Each row of the file has an integer index of a candidate in the first column and a string for the sex of that candidate in the second column. Male candidates (sires) are denoted by an `M` and female candidates (dams) are denoted by an `F`. See an $n = 4$ example below.
+The sex of each candidate in the cohort is stored in a [space-separated values files](https://en.wikipedia.org/wiki/Delimiter-separated_values). Each row of the file has an integer index of a candidate in the first column and a string for the sex of that candidate in the second column. Male candidates (sires) are denoted by an `M` and female candidates (dams) are denoted by an `F`.
 
-| Variable | File Contents |
-| :------: | :------------ |
-| $\mathcal{S} = \lbrace 1, 3\rbrace$ <br> $\mathcal{D} = \lbrace 2, 4\rbrace$ | `1 M`<br>`2 F`<br>`3 M`<br>`4 F` |
+For example, the file contents
 
-### Expected Breeding Values ($\boldsymbol{\mu}, \boldsymbol{\bar\mu}$)
+```text
+1 M
+2 F
+3 M
+4 F
+```
+
+correspond to the index sets $\mathcal{S} = \lbrace 1, 3\rbrace$, $\mathcal{D} = \lbrace 2, 4\rbrace$.
+
+### Expected Breeding Values (μ, μ&#772;)
 
 EBVs, regardless whether actual ($\boldsymbol{\mu}$) or average ($\boldsymbol{\bar\mu}$), are simply stored with one value per line. Unlike the sex file, here the line number indicates the candidate index rather than storing a separate index column. See an $n = 4$ example below.
 
