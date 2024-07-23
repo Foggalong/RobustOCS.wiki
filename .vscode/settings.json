@@ -1,0 +1,34 @@
+{
+    "cSpell.words": [
+        "bmatrix",
+        "boldsymbol",
+        "deemphasise",
+        "deemphasised",
+        "Gorjanc",
+        "Gurobi",
+        "Gurobi's",
+        "gurobipy",
+        "HiGHS",
+        "highspy",
+        "mathbb",
+        "mathbf",
+        "mathcal",
+        "mubar",
+        "ndarray",
+        "numpy",
+        "Pocrnić",
+        "robustocs",
+        "rocs",
+        "spmatrix",
+        "timeit",
+        "todense",
+        "WNRM"
+    ],
+    /*
+        Wiki markdown is linted in VSCode using markdownlint:
+        https://github.com/DavidAnson/vscode-markdownlint
+    */
+    "markdownlint.config": {        
+        "first-line-h1": false
+    }
+}
