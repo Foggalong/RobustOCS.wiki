@@ -1,6 +1,6 @@
-What would documentation be without some examples? If anything here is unclear, please do [open an issue](https://github.com/Foggalong/RobustOCS/issues).
+What would documentation be without some examples? If anything here is unclear, please do [open an issue](https://github.com/Foggalong/RobustOCS/issues/new?assignees=&labels=documentation&projects=&template=documentation.md&title=).
 
-## Toy Example $(n = 2)$
+## Toy Example (_n_ = 2)
 
 When first testing the theory behind our methods, [Julian](https://www.ed.ac.uk/profile/julian-hall) came up with a small two candidate example excluding sex data. The variables are
 
@@ -19,7 +19,7 @@ $$
     \end{bmatrix}.
 $$
 
-On examining the data, we see that candidate two has a higher average expected breeding value ($\bar{\mu}_1 < \bar{\mu}_2$), but that it also comes with a far higher variance ($\omega_{11} < \omega_{22}$). Since the relationships are equivalent ($\sigma_{11} = \sigma_{22}$), we'd expect standard optimization to go all in on candidate two, but robust optimization to deemphasise it in favour of the safer first candidate.
+On examining the data, we see that candidate two has a higher average expected breeding value ($\bar\mu_1 < \bar\mu_2$), but that it also comes with a far higher variance ($\omega_{11} < \omega_{22}$). Since the relationships are equivalent ($\sigma_{11} = \sigma_{22}$), we'd expect standard optimization to go all in on candidate two, but robust optimization to deemphasise it in favour of the safer first candidate.
 
 This toy can easily be extended with sex data and then solved using the RobustOCS module, which we import as below.
 
@@ -116,7 +116,7 @@ w'*Ω*w: 0.3792386953366983
 
 showing the constraint shows a good fit to equality.
 
-## Small Example $(n = 50)$
+## Small Example (_n_ = 50)
 
 Looking slightly larger, we can use a small 50 candidate cohort to explore how the solutions differ between Gurobi and HiGHS. This time the matrix variables $\Sigma$, $\boldsymbol{\bar{\mu}}$, and $\Omega$ are stored in [`A50.txt`], [`EBV50.txt`], and [`S50.txt`] respectively.
 
@@ -229,6 +229,6 @@ We see that HiGHS consistently outperforms Gurobi across both the standard and r
 
 -----
 
-_1: The RobustOCS repository doesn't contain the $n = 10,\!000$ data files due to GitHub's storage limitations. Feel free to contact the authors for access._
+_1: The RobustOCS repository doesn't contain the 10,000 candidate data files due to GitHub's storage limitations. Feel free to contact the authors for access._
 
 _2: Gurobi crashed without displaying an error message when attempting to solve using conic programming for the largest problem._
