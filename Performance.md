@@ -9,6 +9,7 @@ In the table below is the solver time for the $n = 1,\!000$ example with each me
 | 92ae275 |             0.676 |            0.204 |          2.750 |       24.600 |       1.680 | 507.3 |
 | 48e645f |             0.675 |            0.205 |          2.750 |       24.600 |       1.680 | 508.7 |
 | 3433097 |             0.676 |            0.204 |          2.760 |       24.400 |       1.700 | 508.1 |
+| 64a9916 |             0.671 |            0.185 |          2.770 |       24.600 |       1.650 | 505.3 |
 
 Data is gathered using the following bash script which leverages the [timeit](https://docs.python.org/3/library/timeit.html) Python command.
 
