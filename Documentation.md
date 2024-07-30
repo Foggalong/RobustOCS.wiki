@@ -14,7 +14,7 @@ help(robustocs.makeA)
 
 It assumed some understanding of the basic concepts discussed in the [Examples](https://github.com/Foggalong/RobustOCS/wiki/Examples) and [Modelling](https://github.com/Foggalong/RobustOCS/wiki/Modelling) pages, though if anything here is unclear please do [open an issue](https://github.com/Foggalong/RobustOCS/issues/new?assignees=&labels=documentation&projects=&template=documentation.md&title=).
 
-## Documentation
+## Functions
 
 ### Loaders
 
