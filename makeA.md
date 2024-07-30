@@ -26,14 +26,14 @@ Consider an [example cohort with four candidates](https://github.com/Foggalong/R
 If we apply an algorithm, set out in papers such as Henderson [\[1\]](https://github.com/Foggalong/RobustOCS/wiki/makeA#references), to form this into WNRM ($A$). For the $t^\text{th}$ candidate with parent indices $p$ and $q$,
 
 1. If both parents are known, _i.e._ $p > 0$ and $q > 0$,
-   1. $a_{ti} = a_{it} = \frac{1}{2}(a_{ip}, + a_{iq})$ for $i = 1, 2, \ldots, t - 1$,
-   2. $a_{tt} = 1 + \frac{1}{2}a_{pq}$.
+   1. $a_{ij} = a_{ji} = \frac{1}{2}(a_{jp}, + a_{jq})$ for $j = 1, 2, \ldots, i-1$,
+   2. $a_{ii} = 1 + \frac{1}{2}a_{pq}$.
 2. If only one parent is known, _i.e._ $p > 0$ and $q = 0$,
-   1. $a_{ti} = a_{it} = \frac{1}{2}a_{ip}$ for $i = 1, \ldots, t-1$,
-   2. $a_{tt} = 1$.
+   1. $a_{ij} = a_{ji} = \frac{1}{2}a_{jp}$ for $j = 1, \ldots, i-1$,
+   2. $a_{ii} = 1$.
 3. If neither parent is known, _i.e._ $p = 0$ and $q = 0$, 
-   1. $a_{ti} = a_{it} = 0$ for $i = 1, \ldots, t-1$,
-   2. $a_{tt} = 1$.
+   1. $a_{ij} = a_{ji} = 0$ for $j = 1, \ldots, i-1$,
+   2. $a_{ii} = 1$.
 
 We can apply this to the above example, populating the matrix $A$ from the top left entry outwards.  Since candidate 1 has unknown parentage, $(p, q) = (0, 0)$, we simply have $a_{11} = 1$. Candidate 2 has half-known parentage, $(p, q) = (1, 0)$. Thus we have
 
