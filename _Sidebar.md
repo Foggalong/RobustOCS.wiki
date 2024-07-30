@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Foggalong/RobustOCS/wiki)
 ### [Examples](https://github.com/Foggalong/RobustOCS/wiki/Examples)
 - [Toy Example (_n_ = 2)](https://github.com/Foggalong/RobustOCS/wiki/Examples#toy-example-n--2)
-- [Small Example (_n_ = 50)](https://github.com/Foggalong/RobustOCS/wiki/Examples#small-example-n--50))
+- [Small Example (_n_ = 50)](https://github.com/Foggalong/RobustOCS/wiki/Examples#small-example-n--50)
 - [Scaling to Realistic Examples](https://github.com/Foggalong/RobustOCS/wiki/Examples#scaling-to-realistic-examples)
 ### [File Formats](https://github.com/Foggalong/RobustOCS/wiki/File-Formats)
 - [Candidate Sexes (_S_, _D_)](https://github.com/Foggalong/RobustOCS/wiki/File-Formats#candidate-sexes-s-d)
