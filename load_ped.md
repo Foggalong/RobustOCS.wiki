@@ -4,17 +4,17 @@ load_ped(filename)
 
 Function for reading pedigree files into a Python dictionary.
 
-#### Parameters
+## Parameters
 
 - **filename : _str_**<br>
   The filename of the pedigree to be loaded, including the extension (not necessarily `.ped`) and full path from the current working directory.
 
-#### Returns
+## Returns
 
 - **_dict_**<br>
   A Python dictionary which represents the pedigree structure. Integer keys give the index of each candidate and an (integer, integer) value tuple gives the indices of that candidates parents. An index of zero in the latter signifies unknown parentage for that candidate.
 
-#### Examples
+## Examples
 
 Consider an example cohort with four candidates:
 
