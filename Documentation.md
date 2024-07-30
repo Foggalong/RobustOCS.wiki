@@ -1,5 +1,3 @@
-**⚠️ under construction ⚠️**
-
 This page outlines all functions available through the module via
 
 ```python
@@ -67,7 +65,7 @@ Functions provided are:
 
 ## Parameters
 
-Of the module functions which can be used to solve robust OCS using HiGHS or Gurobi, parameters are common.
+Across the functions the module provides, particularly the solvers, many of the parameters are held in common. Below is a top-level summary of these and what each of them do, though specific function documentation pages should be consulted for order and usage.
 
 ### Problem Variables
 
@@ -94,7 +92,7 @@ In addition, there are parameters which control the running of the optimization 
 
 Name | Notes
 :--- | :----
-`time_limit` | How many seconds to give the solver. Note this is applied as a limit on each sub-problem for SQP.
+`time_limit` | How many seconds to give the solver. Note this is applied as a limit on each sub-problem for SQP (see [#16](https://github.com/Foggalong/RobustOCS/issues/16)
 `max_duality_gap` | Maximum absolute difference allowed between primal and dual values. This is Gurobi specific at present.
 `max_iterations` | A limit on how many constraints the SQP method may add if it does not converge.
 `robust_gap_tol` | Maximum absolute difference allowed between $z$ and $\sqrt{ \mathbf{w}^T \Omega \mathbf{w} }$ in the robust constraint.
