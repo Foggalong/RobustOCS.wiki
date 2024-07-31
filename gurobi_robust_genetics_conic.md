@@ -2,7 +2,7 @@
 gurobi_robust_genetics_conic(sigma, mubar, omega, sires, dams, lam, kappa, dimension, upper_bound, lower_bound, time_limit, max_duality_gap, model_output, debug)
 ```
 
-Solve the robust optimal contribution selection problem using Gurobi. Consider a breeding cohort whose relationships are modelled some matrix $\Sigma$, and whose expected breeding values have mean $\boldsymbol{\bar\mu}$ and variance $\Omega$ This function uses [conic programming](https://github.com/Foggalong/RobustOCS/wiki/Modelling#robust-problems) the contribution $\mathbf{w}$ which maximises expected breeding value subject to considering the worst case for group co-ancestry under some constraints.
+Solve the robust optimal contribution selection problem using Gurobi. Consider a breeding cohort whose relationships are modelled some matrix $\Sigma$, and whose expected breeding values have mean $\boldsymbol{\bar\mu}$ and variance $\Omega$. This function uses [conic programming](https://github.com/Foggalong/RobustOCS/wiki/Modelling#robust-problems) the contribution $\mathbf{w}$ which maximises expected breeding value subject to considering the worst case for group co-ancestry under some constraints.
 
 ## Parameters
 
