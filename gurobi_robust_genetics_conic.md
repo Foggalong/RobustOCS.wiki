@@ -1,5 +1,5 @@
 ```python
-gurobi_robust_genetics_conic(sigma, mubar, omega, sires, dams, lam, kappa, dimension, upper_bound, lower_bound, time_limit, max_duality_gap, model_output, debug)
+gurobi_robust_genetics_conic(sigma, mubar, omega, sires, dams, lam, kappa, dimension, upper_bound, lower_bound, time_limit, model_output, debug)
 ```
 
 Solve the robust optimal contribution selection problem using Gurobi. Consider a breeding cohort whose relationships are modelled some matrix $\Sigma$, and whose expected breeding values have mean $\boldsymbol{\bar\mu}$ and variance $\Omega$. This function uses [conic programming](https://github.com/Foggalong/RobustOCS/wiki/Modelling#robust-problems) the contribution $\mathbf{w}$ which maximises expected breeding value subject to considering the worst case for group co-ancestry under some constraints.
@@ -28,8 +28,6 @@ Solve the robust optimal contribution selection problem using Gurobi. Consider a
   Lower bound on how much each candidate can contribute. This can be an array of differing bounds for each candidate, or a float which applies to all candidates equally. This value should be such that $0\leq l_i \leq u_i \leq 1$ and the default is, $\mathbf{l} = \mathbf{0}$, enforced by the contributions $\mathbf{w}$ being a vector proportions rather than absolute values.
 - **time_limit : _float, optional_**<br>
   Maximum amount of time in seconds to give Gurobi to solve the problem. Optional, with the default being no time limit.
-- **max_duality_gap : _float, optional_**<br>
-  Maximum allowable duality gap to give Gurobi when solving the problem. Optional, with the default being to not allow any duality gap.
 - **model_output : _str, optional_**<br>
   Name to use if saving the model file to the working directory. If given, the string is used as the file name, '{model_output}.mps'. This is optional, and by default the file isn't saved.
 - **debug : _bool, optional_**<br>

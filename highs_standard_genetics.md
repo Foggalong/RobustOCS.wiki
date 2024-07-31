@@ -1,5 +1,5 @@
 ```python
-highs_standard_genetics(sigma, mu, sires, dams, lam, kappa, dimension, upper_bound, lower_bound, time_limit, max_duality_gap, model_output, debug)
+highs_standard_genetics(sigma, mu, sires, dams, lam, kappa, dimension, upper_bound, lower_bound, time_limit, model_output, debug)
 ```
 
 Solve the non-robust (_i.e._ standard) optimal contribution selection problem using HiGHS. Consider a breeding cohort whose relationships are modelled some matrix $\Sigma$ with and whose expected breeding values $\boldsymbol\mu$. This function uses [quadratic programming](https://github.com/Foggalong/RobustOCS/wiki/Modelling#definitions) the contribution $\mathbf{w}$ which maximises expected breeding value subject to considering the worst case for group co-ancestry under some constraints.
@@ -24,8 +24,6 @@ Solve the non-robust (_i.e._ standard) optimal contribution selection problem us
   Lower bound on how much each candidate can contribute. This can be an array of differing bounds for each candidate, or a float which applies to all candidates equally. This value should be such that $0\leq l_i \leq u_i \leq 1$ and the default is, $\mathbf{l} = \mathbf{0}$, enforced by the contributions $\mathbf{w}$ being a vector proportions rather than absolute values.
 - **time_limit : _float, optional_**<br>
   Maximum amount of time in seconds to give HiGHS to solve the problem. Optional, with the default being no time limit.
-- **max_duality_gap : _float, optional_**<br>
-  Cannot yet set a maximum duality gap with HiGHS (see [#27](https://github.com/Foggalong/RobustOCS/issues/27)), so any input here is ignored.
 - **model_output : _str, optional_**<br>
   Name to use if saving the model file to the working directory. If given, the string is used as the file name, '{model_output}.mps'. This is optional, and by default the file isn't saved.
 - **debug : _bool, optional_**<br>

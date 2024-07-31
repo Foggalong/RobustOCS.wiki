@@ -92,8 +92,7 @@ In addition, there are parameters which control the running of the optimization 
 
 Name              | Notes
 :---------------- | :----
-`time_limit`      | How many seconds to give the solver. Note this is applied as a limit on each sub-problem for SQP (see [#16](https://github.com/Foggalong/RobustOCS/issues/16)
-`max_duality_gap` | Maximum absolute difference allowed between primal and dual values. This is Gurobi specific at present.
+`time_limit`      | How many seconds to give the solver. Note this is applied as a limit on each sub-problem for SQP (see [#16](https://github.com/Foggalong/RobustOCS/issues/16)).
 `max_iterations`  | A limit on how many constraints the SQP method may add if it does not converge.
 `robust_gap_tol`  | Maximum absolute difference allowed between $z$ and $\sqrt{ \mathbf{w}^T \Omega \mathbf{w} }$ in the robust constraint.
 

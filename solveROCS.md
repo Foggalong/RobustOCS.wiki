@@ -1,5 +1,5 @@
 ```python
-solveROCS(sigma_filename, mu_filename, sex_filename, lam, omega_filename, kappa, upper_bound, lower_bound, method, solver, issparse, time_limit, max_duality_gap, max_iterations, robust_gap_tol, model_output, debug)
+solveROCS(sigma_filename, mu_filename, sex_filename, lam, omega_filename, kappa, upper_bound, lower_bound, method, solver, issparse, time_limit, max_iterations, robust_gap_tol, model_output, debug)
 ```
 
 A convenient wrapper which allows for accessing all the main features of RobustOCS through a single interface. It handles everything from loading the data from file right through to analysing the solution found. It's best suited for single calls where no further work with the same input data is expected. For anything more complicated like repeated calls or tweaking parameters it's highly recommended that one of the [granular solver functions](https://github.com/Foggalong/RobustOCS/wiki/Documentation#solvers) is used instead.
@@ -32,8 +32,6 @@ A convenient wrapper which allows for accessing all the main features of RobustO
   Lower bound on how much each candidate can contribute. This can be an array of differing bounds for each candidate, or a float which applies to all candidates equally. This value should be such that $0\leq l_i \leq u_i \leq 1$ and the default is, $\mathbf{l} = \mathbf{0}$, enforced by the contributions $\mathbf{w}$ being a vector proportions rather than absolute values.
 - **time_limit : _float, optional_**<br>
   Maximum amount of time in seconds to give the solver to solve the problem. Optional, with the default being no time limit.
-- **max_duality_gap : _float, optional_**<br>
-  Maximum allowable duality gap to give the solver when solving the problem. Cannot yet set a maximum duality gap with HiGHS (see [#27](https://github.com/Foggalong/RobustOCS/issues/27)), so if `solver=highs` any input here is ignored. Optional, with the default being to not allow any duality gap.
 - **max_iterations : _int, optional_**<br>
   Maximum number of iterations that can be taken in solving at can be taken in solving the robust problem using SQP. Optional, with a default value of 1000.
 - **robust_gap_tol : _float, optional_**<br>
