@@ -63,4 +63,4 @@ array([0.38223361, 0.38223361, 0.11776639, 0.11776639])
 0.7768406227995354
 ```
 
-Note that due to differing methods this need not give exactly the same solution as [`gurobi_robust_genetics_conic`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics_conic) or [`gurobi_robust_genetics_sqp`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics_sqp), though they should be similar to some tolerance.
+Note that due to differing methods this need not give exactly the same solution as [`gurobi_robust_genetics_conic`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics_conic) or [`highs_robust_genetics_sqp`](https://github.com/Foggalong/RobustOCS/wiki/highs_robust_genetics_sqp), though they should be similar to some tolerance.
