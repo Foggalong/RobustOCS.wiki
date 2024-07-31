@@ -19,11 +19,22 @@ Constructs Wright's Numerator Relationship Matrix (WNRM) from a given pedigree s
 Consider an [example cohort with four candidates](https://github.com/Foggalong/RobustOCS/wiki/load_ped#examples), which when loaded into Python produces the following dictionary representing the pedigree structure
 
 ```python
->>> robustocs.load_ped("example.ped")
+>>> pedigree = robustocs.load_ped("example.ped")
+>>> pedigree
 {1: [0, 0], 2: [1, 0], 3: [1, 2], 4: [1, 3]}
 ```
 
-If we apply an algorithm, set out in papers such as Henderson [\[1\]](https://github.com/Foggalong/RobustOCS/wiki/makeA#references), to form this into WNRM ($A$). For the $t^\text{th}$ candidate with parent indices $p$ and $q$,
+We can then use this in `makeA` to form the WNRM ($A$) as
+
+```python
+>>> robustocs.makeA(pedigree)
+array([[1.   , 0.5  , 0.75 , 0.875],
+       [0.5  , 1.   , 0.75 , 0.625],
+       [0.75 , 0.75 , 1.25 , 1.   ],
+       [0.875, 0.625, 1.   , 1.375]])
+```
+
+It does this by applying an algorithm, set out in papers such as Henderson [\[1\]](https://github.com/Foggalong/RobustOCS/wiki/makeA#references). For the $t^\text{th}$ candidate with parent indices $p$ and $q$,
 
 1. If both parents are known, _i.e._ $p > 0$ and $q > 0$,
    1. $a_{ij} = a_{ji} = \frac{1}{2}(a_{jp}, + a_{jq})$ for $j = 1, 2, \ldots, i-1$,
@@ -84,7 +95,7 @@ $$A = \begin{bmatrix}
    0.875 & 0.625 & 1.000 & 1.375
 \end{bmatrix}.$$
 
-This matrix can then be used as $\Sigma$ in [optimal contribution selection](https://github.com/Foggalong/RobustOCS/wiki/Modelling) problems.
+We see that this is the same as what `makeA` formed. This matrix $A$ can then be used as $\Sigma$ in [optimal contribution selection](https://github.com/Foggalong/RobustOCS/wiki/Modelling) problems.
 
 ## References
 
