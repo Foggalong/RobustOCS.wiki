@@ -8,7 +8,7 @@ with links to a full breakdown of input parameters, return values, and example u
 
 ```python
 help(robustocs.makeA)
-``` 
+```
 
 It assumed some understanding of the basic concepts discussed in the [Examples](https://github.com/Foggalong/RobustOCS/wiki/Examples) and [Modelling](https://github.com/Foggalong/RobustOCS/wiki/Modelling) pages, though if anything here is unclear please do [open an issue](https://github.com/Foggalong/RobustOCS/issues/new?assignees=&labels=documentation&projects=&template=documentation.md&title=).
 
@@ -22,11 +22,11 @@ Genetics data can be presented in multiple formats, so we provide several functi
 from robustocs import loaders
 ```
 
-Functions provided are:
+The functions contained are:
 
-- [`load_ped`](https://github.com/Foggalong/RobustOCS/wiki/load_ped)
-- [`load_problem`](https://github.com/Foggalong/RobustOCS/wiki/load_problem)
-- [`makeA`](https://github.com/Foggalong/RobustOCS/wiki/makeA)
+- [`load_ped`](https://github.com/Foggalong/RobustOCS/wiki/load_ped) : _read pedigree files into a dictionary_,
+- [`load_problem`](https://github.com/Foggalong/RobustOCS/wiki/load_problem) : _load an optimal contribution selection problem_,
+- [`makeA`](https://github.com/Foggalong/RobustOCS/wiki/makeA) : _form Wright's Numerator Relationship Matrix_.
 
 ### Solvers
 
@@ -36,15 +36,15 @@ There are various [models and methods](https://github.com/Foggalong/RobustOCS/wi
 from robustocs import solvers
 ```
 
-Functions provided are:
+The functions contained are:
 
-- [`gurobi_robust_genetics`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics)
-- [`gurobi_robust_genetics_conic`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics_conic)
-- [`gurobi_robust_genetics_sqp`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics_sqp)
-- [`gurobi_standard_genetics`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_standard_genetics)
-- [`highs_robust_genetics`](https://github.com/Foggalong/RobustOCS/wiki/highs_robust_genetics)
-- [`highs_robust_genetics_sqp`](https://github.com/Foggalong/RobustOCS/wiki/highs_robust_genetics_sqp)
-- [`highs_standard_genetics`](https://github.com/Foggalong/RobustOCS/wiki/highs_standard_genetics)
+- [`gurobi_robust_genetics`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics) : _solve robust OCS with Gurobi_,
+- [`gurobi_robust_genetics_conic`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics_conic) : _solve robust OCS with Gurobi using conic programming_,
+- [`gurobi_robust_genetics_sqp`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_robust_genetics_sqp) : _solve robust OCS with Gurobi using sequential quadratic programming_,
+- [`gurobi_standard_genetics`](https://github.com/Foggalong/RobustOCS/wiki/gurobi_standard_genetics) : _solve non-robust OCS with Gurobi_,
+- [`highs_robust_genetics`](https://github.com/Foggalong/RobustOCS/wiki/highs_robust_genetics) : _solve robust OCS with HiGHS_,
+- [`highs_robust_genetics_sqp`](https://github.com/Foggalong/RobustOCS/wiki/highs_robust_genetics_sqp) : _solve robust OCS with HiGHS using sequential quadratic programming_,
+- [`highs_standard_genetics`](https://github.com/Foggalong/RobustOCS/wiki/highs_standard_genetics) : _solve non-robust OCS with HiGHS_.
 
 ### Utilities
 
@@ -54,14 +54,14 @@ Aside from the core loading and solving functions, there are additional utility 
 from robustocs import utils
 ```
 
-Functions provided are:
+The functions contained are:
 
-- [`check_uncertainty_constraint`](https://github.com/Foggalong/RobustOCS/wiki/check_uncertainty_constraint)
-- [`expected_genetic_merit`](https://github.com/Foggalong/RobustOCS/wiki/expected_genetic_merit)
-- [`group_coancestry`](https://github.com/Foggalong/RobustOCS/wiki/group_coancestry)
-- [`group_coancestry_fast`](https://github.com/Foggalong/RobustOCS/wiki/group_coancestry_fast)
-- [`print_compare_solutions`](https://github.com/Foggalong/RobustOCS/wiki/print_compare_solutions)
-- [`solveROCS`](https://github.com/Foggalong/RobustOCS/wiki/solveROCS)
+- [`check_uncertainty_constraint`](https://github.com/Foggalong/RobustOCS/wiki/check_uncertainty_constraint) : _assess the gap between_ $z$ _and_ $\sqrt{\mathbf{w}^{T}\Omega\mathbf{w}}$ _in the robust problem (see [modelling](https://github.com/Foggalong/RobustOCS/wiki/Modelling#robust-problems))_,
+- [`expected_genetic_merit`](https://github.com/Foggalong/RobustOCS/wiki/expected_genetic_merit) : _compute the expected genetic merit,_ $\mathbf{w}^{T}\boldsymbol\mu$,
+- [`group_coancestry`](https://github.com/Foggalong/RobustOCS/wiki/group_coancestry) : _compute the group co-ancestry_, $\mathbf{w}^{T}\Omega\mathbf{w}$,
+- [`group_coancestry_fast`](https://github.com/Foggalong/RobustOCS/wiki/group_coancestry_fast) : _compute the group co-ancestry quicker using solution data_,
+- [`print_compare_solutions`](https://github.com/Foggalong/RobustOCS/wiki/print_compare_solutions) : _formatting for printing two solution alongside each other_,
+- [`solveROCS`](https://github.com/Foggalong/RobustOCS/wiki/solveROCS) : _wrapper for quick-starting RobustOCS_.
 
 ## Parameters
 
@@ -71,18 +71,18 @@ Across the functions the module provides, particularly the solvers, many of the 
 
 These are passed as parameters and are outlined below with their name in the module, their mathematical symbol, and usage notes.
 
-Name | Symbol | Notes
-:--- | :----: | :----
-`sigma` | $\Sigma$ | Covariance matrix of the candidates in the cohorts for selection. This must be symmetric positive definite; if using an estimated model any correction should be done before being passed to RobustOCS.
-`mubar` | $\boldsymbol{\bar{\mu}}$ | Vector of expected values of the expected returns for candidates in the cohort for selection. In the non-robust problems this is `mu` ($\boldsymbol{\mu}$).
-`omega` | $\Omega$ | Covariance matrix for expected returns for candidates in the cohort for selection. This must be symmetric positive definite; any estimation or correction should be done before being passed to RobustOCS.
-`sires` | $\mathcal{S}$ | Identifies sires (male candidates) in the cohort.
-`dams` | $\mathcal{D}$ | Identifies dams (female candidates) in the cohort.
-`lam` | $\lambda$ | Controls the balance between risk and return, with lower values giving riskier selections and higher more conservative ones. This _can_ take any real value, but $\lambda<0$ effectively corresponds to rewarding inbreeding so should not be considered. Note that the parameter is specifically **not** `lambda` because this is a [Python keyword](https://docs.python.org/3/reference/expressions.html#lambda).
-`kappa` | $\kappa$ | Controls how resilient the solution must be to variation in expected breeding values. Can take any positive real values, with higher values representing a higher tolerance for uncertainty. Taking $\kappa = 0$ corresponds to assuming $\boldsymbol{\mu}$ is known exactly, while $\kappa = \infty$ corresponds to unlimited tolerance for uncertainty.
-`dimension` | $n$ | Number of candidates in the cohort, i.e. the dimension of the problem. While strictly speaking this is evident from the other parameters, it's asked for as a convenience.
-`upper_bound` | $\mathbf{u}$ | Upper bound on the proportion each candidate can contribute, so $0\leq l_i \leq u_i \leq 1$.
-`lower_bound` | $\mathbf{l}$ | Lower bound on the proportion each candidate can contribute, so $0\leq l_i \leq u_i \leq 1$.
+Name          | Symbol                   | Notes
+:------------ | :----------------------: | :----
+`sigma`       | $\Sigma$                 | Covariance matrix of the candidates in the cohorts for selection. This must be symmetric positive definite; if using an estimated model any correction should be done before being passed to RobustOCS.
+`mubar`       | $\boldsymbol{\bar{\mu}}$ | Vector of expected values of the expected returns for candidates in the cohort for selection. In the non-robust problems this is `mu` ($\boldsymbol{\mu}$).
+`omega`       | $\Omega$                 | Covariance matrix for expected returns for candidates in the cohort for selection. This must be symmetric positive definite; any estimation or correction should be done before being passed to RobustOCS.
+`sires`       | $\mathcal{S}$            | Identifies sires (male candidates) in the cohort.
+`dams`        | $\mathcal{D}$            | Identifies dams (female candidates) in the cohort.
+`lam`         | $\lambda$                | Controls the balance between risk and return, with lower values giving riskier selections and higher more conservative ones. This _can_ take any real value, but $\lambda<0$ effectively corresponds to rewarding inbreeding so should not be considered. Note that the parameter is specifically **not** `lambda` because this is a [Python keyword](https://docs.python.org/3/reference/expressions.html#lambda).
+`kappa`       | $\kappa$                 | Controls how resilient the solution must be to variation in expected breeding values. Can take any positive real values, with higher values representing a higher tolerance for uncertainty. Taking $\kappa = 0$ corresponds to assuming $\boldsymbol{\mu}$ is known exactly, while $\kappa = \infty$ corresponds to unlimited tolerance for uncertainty.
+`dimension`   | $n$                      | Number of candidates in the cohort, i.e. the dimension of the problem. While strictly speaking this is evident from the other parameters, it's asked for as a convenience.
+`upper_bound` | $\mathbf{u}$             | Upper bound on the proportion each candidate can contribute, so $0\leq l_i \leq u_i \leq 1$.
+`lower_bound` | $\mathbf{l}$             | Lower bound on the proportion each candidate can contribute, so $0\leq l_i \leq u_i \leq 1$.
 
 RobustOCS doesn't support passing arbitrary linear constraints $A\mathbf{w} = \mathbf{b}$ at this time.
 
@@ -90,18 +90,18 @@ RobustOCS doesn't support passing arbitrary linear constraints $A\mathbf{w} = \m
 
 In addition, there are parameters which control the running of the optimization tools themselves.
 
-Name | Notes
-:--- | :----
-`time_limit` | How many seconds to give the solver. Note this is applied as a limit on each sub-problem for SQP (see [#16](https://github.com/Foggalong/RobustOCS/issues/16)
+Name              | Notes
+:---------------- | :----
+`time_limit`      | How many seconds to give the solver. Note this is applied as a limit on each sub-problem for SQP (see [#16](https://github.com/Foggalong/RobustOCS/issues/16)
 `max_duality_gap` | Maximum absolute difference allowed between primal and dual values. This is Gurobi specific at present.
-`max_iterations` | A limit on how many constraints the SQP method may add if it does not converge.
-`robust_gap_tol` | Maximum absolute difference allowed between $z$ and $\sqrt{ \mathbf{w}^T \Omega \mathbf{w} }$ in the robust constraint.
+`max_iterations`  | A limit on how many constraints the SQP method may add if it does not converge.
+`robust_gap_tol`  | Maximum absolute difference allowed between $z$ and $\sqrt{ \mathbf{w}^T \Omega \mathbf{w} }$ in the robust constraint.
 
 ### Debug Variables
 
 Finally, there are parameters which control how much output the user receives.
 
-Name | Notes
-:--- | :----
+Name           | Notes
+:------------- | :----
 `model_output` | Filename to save the model file to, if desired. Uses the [MPS format](https://en.wikipedia.org/wiki/MPS_(format)).
-`debug` | Boolean which specifies whether to spew output to the terminal.
+`debug`        | Boolean which specifies whether to spew output to the terminal.
