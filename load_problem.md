@@ -47,22 +47,33 @@ Used to load variables for a robust or non-robust optimal contribution selection
 In cases where all variables are needed, example usage may look like
 
 ```python
-sigma, mubar, omega, n, sires, dams, names = robustocs.load_problem(
-    sigma_filename="examples/04/A04.txt",
-    mu_filename="examples/04/EBV04.txt",
-    omega_filename="examples/04/S04.txt",
-    sex_filename="examples/04/SEX04.txt",
-    issparse=True
-)
+>>> sigma, mubar, omega, n, sires, dams, names = robustocs.load_problem(
+...     sigma_filename="examples/04/A04.txt",
+...     mu_filename="examples/04/EBV04.txt",
+...     omega_filename="examples/04/S04.txt",
+...     sex_filename="examples/04/SEX04.txt",
+...     issparse=True
+... )
+>>> sigma
+<4x4 sparse matrix of type '<class 'numpy.float64'>'
+	with 4 stored elements in Compressed Sparse Row format>
 ```
 
 In cases where only some of the variables are needed (and the corresponding input parameters omitted), the outputs can ignored using the underscore with Python as so 
 
 ```python 
-sigma, mubar, omega, n, _, _, _ = rocs.load_problem(
-    sigma_filename="example.ped",
-    mu_filename="example.ebv",
-    omega_filename="example.omega",
-    pedigree=True
-)
+>>> sigma, mubar, omega, n, _, _, _ = robustocs.load_problem(
+...     sigma_filename="example.ped",
+...     mu_filename="example.ebv",
+...     omega_filename="example.omega",
+...     pedigree=True
+... )
+>>> sigma
+array([[1.   , 0.5  , 0.75 , 0.875],
+       [0.5  , 1.   , 0.75 , 0.625],
+       [0.75 , 0.75 , 1.25 , 1.   ],
+       [0.875, 0.625, 1.   , 1.375]])
+
 ```
+
+To continue computations with these matrices outside RobustOCS, [NumPy](https://numpy.org/) (and [SciPy](https://scipy.org/) if matrices were loaded as sparse) must be imported too.
