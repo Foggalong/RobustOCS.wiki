@@ -92,7 +92,7 @@ In addition, there are parameters which control the running of the optimization 
 
 Name              | Notes
 :---------------- | :----
-`time_limit`      | How many seconds to give the underling solver (not the RobustOCS function overall) to find a solution. Note this may overrun slightly for HiGHS (see [#16](https://github.com/Foggalong/RobustOCS/issues/16)).
+`time_limit`      | How many seconds to give the underling solver (not RobustOCS overall) to find a solution.
 `max_iterations`  | A limit on how many constraints the SQP method may add if it does not converge.
 `robust_gap_tol`  | Maximum absolute difference allowed between $z$ and $\sqrt{ \mathbf{w}^T \Omega \mathbf{w} }$ in the robust constraint.
 
