@@ -25,8 +25,21 @@ from robustocs import loaders
 The functions contained are:
 
 - [`load_ped`](https://github.com/Foggalong/RobustOCS/wiki/load_ped) : _read pedigree files into a dictionary_,
-- [`load_problem`](https://github.com/Foggalong/RobustOCS/wiki/load_problem) : _load an optimal contribution selection problem_,
+- [`load_problem`](https://github.com/Foggalong/RobustOCS/wiki/load_problem) : _load an optimal contribution selection problem_.
+
+### Pedigree
+
+One of the options for modelling the relationships with $\Sigma$ is to use [Wright's Numerator Relationship Matrix](https://github.com/Foggalong/RobustOCS/wiki/File-Formats#relationship-matrix-%CF%83). Doing so enables some additional tricks, particularly where the inverse $\Sigma^{-1}$ is needed, which we include here. These can be used by importing the full module or this submodule via
+
+```python
+from robustocs import pedigree
+```
+
+The functions contained are:
+
+
 - [`makeA`](https://github.com/Foggalong/RobustOCS/wiki/makeA) : _form Wright's Numerator Relationship Matrix_.
+- [`make_invA`](https://github.com/Foggalong/RobustOCS/wiki/make_invA) : _form the inverse of Wright's Numerator Relationship Matrix_.
 
 ### Solvers
 
