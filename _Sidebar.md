@@ -11,6 +11,8 @@
 - [Expected Breeding Values (μ, μ̄)](https://github.com/Foggalong/RobustOCS/wiki/File-Formats#expected-breeding-values-%CE%BC-%CE%BC%CC%84)
 - [EBV Covariance (Ω)](https://github.com/Foggalong/RobustOCS/wiki/File-Formats#ebv-covariance-%CF%89)
 - [Relationship Matrix (Σ)](https://github.com/Foggalong/RobustOCS/wiki/File-Formats#relationship-matrix-%CF%83)
+- [Solution vector (_w_)](https://github.com/Foggalong/RobustOCS/wiki/File-Formats#solution-vector-w)
+- [Model File](https://github.com/Foggalong/RobustOCS/wiki/File-Formats#model-file)
 - [Realistic Data Generation](https://github.com/Foggalong/RobustOCS/wiki/File-Formats#realistic-data-generation)
 ### [Modelling](https://github.com/Foggalong/RobustOCS/wiki/Modelling)
 ### [Performance](https://github.com/Foggalong/RobustOCS/wiki/Performance)
