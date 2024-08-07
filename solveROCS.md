@@ -36,6 +36,8 @@ A convenient wrapper which allows for accessing all the main features of RobustO
   Maximum number of iterations that can be taken in solving at can be taken in solving the robust problem using SQP. Optional, with a default value of 1000.
 - **robust_gap_tol : _float, optional_**<br>
   Tolerance when checking whether an approximating constraint is active and whether the SQP overall has converged. This is specific to robust optimization and will be ignored if doing standard optimization. Default value is $10^{-7}$.
+- **solution_output : _str, optional_**<br>
+  Name to use if saving the solution vector to a file in the working directory. If given, the string is used as the file name, '{solution_output}.csv'. This is optional, and by default the file isn't saved.
 - **model_output : _str, optional_**<br>
   Name to use if saving the model file to the working directory. If given, the string is used as the file name, '{model_output}.mps'. This is optional, and by default the file isn't saved.
 - **debug : _bool, optional_**<br>
