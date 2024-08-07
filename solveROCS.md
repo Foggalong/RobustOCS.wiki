@@ -77,7 +77,7 @@ array([0.38225694, 0.38225694, 0.11774306, 0.11774306])
 1.8345819499601834 
 ```
 
-If we in addition use the parameters `solution_output="filename1"` and `model_output="filename2"`, information will also be saved to files within the local directory. From the first parameter we have a [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file `filename1.csv` which includes the solution alongside the candidates identifiers, which are loaded alongside sex data from `SEX04.txt`.
+If we in addition use the parameter `solution_output="filename"`, information will also be saved to files within the local directory. From the first parameter we have a [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file `filename.csv` which includes the solution alongside the candidates identifiers, which are loaded alongside sex data from `SEX04.txt`.
 
 ```text
 candidate,contribution
@@ -86,101 +86,3 @@ candidate,contribution
 3,0.11774305542623399
 4,0.11774305543354763
 ```
-
-From the second parameter we have an [MPS](https://en.wikipedia.org/wiki/MPS_(format)) file `filename2.mps` which includes the model in a format that can be read into other optimization software.
-
-```mps
-NAME        robust-genetics
-ROWS
- N  Obj     
- E  r0      
- E  r1      
- G  r2      
- G  r3      
- G  r4      
- G  r5      
- G  r6      
- G  r7      
- G  r8      
- G  r9      
- G  r10     
- G  r11     
- G  r12     
-COLUMNS
-    c0        Obj       -1
-    c0        r0        1
-    c0        r3        -0.05555555556
-    c0        r4        -0.04761904762
-    c0        r5        -0.03961550665
-    c0        r6        -0.04446456755
-    c0        r7        -0.04235026123
-    c0        r8        -0.04290175015
-    c0        r9        -0.04263010846
-    c0        r10       -0.04249123841
-    c0        r11       -0.04242101681
-    c0        r12       -0.0424561939
-    c1        Obj       -1
-    c1        r1        1
-    c1        r3        -0.05555555556
-    c1        r4        -0.04761904762
-    c1        r5        -0.03961550665
-    c1        r6        -0.04446456755
-    c1        r7        -0.04235026123
-    c1        r8        -0.04290175015
-    c1        r9        -0.04263010846
-    c1        r10       -0.04249123841
-    c1        r11       -0.04242101681
-    c1        r12       -0.0424561939
-    c2        Obj       -2
-    c2        r0        1
-    c2        r2        -2
-    c2        r4        -0.2857142857
-    c2        r5        -0.5738417606
-    c2        r6        -0.3992755682
-    c2        r7        -0.4753905958
-    c2        r8        -0.4555369945
-    c2        r9        -0.4653160956
-    c2        r10       -0.4703154171
-    c2        r11       -0.472843395
-    c2        r12       -0.4715770195
-    c3        Obj       -2
-    c3        r1        1
-    c3        r2        -2
-    c3        r4        -0.2857142857
-    c3        r5        -0.5738417606
-    c3        r6        -0.3992755682
-    c3        r7        -0.4753905958
-    c3        r8        -0.4555369945
-    c3        r9        -0.4653160956
-    c3        r10       -0.4703154171
-    c3        r11       -0.472843395
-    c3        r12       -0.4715770196
-    c4        Obj       1
-    c4        r2        1.414213562
-    c4        r3        0.2357022604
-    c4        r4        0.2857142857
-    c4        r5        0.4391994692
-    c4        r6        0.3395559593
-    c4        r7        0.3811586449
-    c4        r8        0.3699825127
-    c4        r9        0.3754615893
-    c4        r10       0.3782821592
-    c4        r11       0.3797133209
-    c4        r12       0.3789959814
-RHS
-    RHS_V     r0        0.5
-    RHS_V     r1        0.5
-BOUNDS
- UP BOUND     c0        1
- UP BOUND     c1        1
- UP BOUND     c2        1
- UP BOUND     c3        1
-QUADOBJ
-    c0        c0        0.5
-    c1        c1        0.5
-    c2        c2        0.5
-    c3        c3        0.5
-ENDATA
-```
-
-Note that with [SQP methods](https://github.com/Foggalong/RobustOCS/wiki/Modelling), the model file produced will be for the final model the solver constructed. This includes all of the constraints necessary to approximate the relaxed robust objective term.
