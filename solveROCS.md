@@ -77,7 +77,7 @@ array([0.38225694, 0.38225694, 0.11774306, 0.11774306])
 1.8345819499601834 
 ```
 
-If we in addition use the parameter `solution_output="filename"`, information will also be saved to files within the local directory. From the first parameter we have a [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file `filename.csv` which includes the solution alongside the candidates identifiers, which are loaded alongside sex data from `SEX04.txt`.
+If we in addition use the parameter `solution_output="filename"`, the `selection` will also be saved to a [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file `filename.csv` in the working directory. This gives optimal contributions alongside the candidates identifiers, which are loaded alongside sex data from `SEX04.txt`.
 
 ```text
 candidate,contribution
