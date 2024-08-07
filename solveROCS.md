@@ -1,5 +1,5 @@
 ```python
-solveROCS(sigma_filename, mu_filename, sex_filename, lam, omega_filename, kappa, upper_bound, lower_bound, method, solver, issparse, time_limit, max_iterations, robust_gap_tol, model_output, debug)
+solveROCS(sigma_filename, mu_filename, sex_filename, lam, omega_filename, kappa, upper_bound, lower_bound, method, solver, issparse, time_limit, max_iterations, robust_gap_tol, solution_output, model_output, debug)
 ```
 
 A convenient wrapper which allows for accessing all the main features of RobustOCS through a single interface. It handles everything from loading the data from file right through to analysing the solution found. It's best suited for single calls where no further work with the same input data is expected. For anything more complicated like repeated calls or tweaking parameters it's highly recommended that one of the [granular solver functions](https://github.com/Foggalong/RobustOCS/wiki/Documentation#solvers) is used instead.
@@ -37,9 +37,9 @@ A convenient wrapper which allows for accessing all the main features of RobustO
 - **robust_gap_tol : _float, optional_**<br>
   Tolerance when checking whether an approximating constraint is active and whether the SQP overall has converged. This is specific to robust optimization and will be ignored if doing standard optimization. Default value is $10^{-7}$.
 - **solution_output : _str, optional_**<br>
-  Name to use if saving the solution vector to a file in the working directory. If given, the string is used as the file name, '{solution_output}.csv'. This is optional, and by default the file isn't saved.
+  Name to use if saving the solution vector to a CSV file in the working directory. If given, the string is used as the file name, `{solution_output}.csv`. This is optional, and by default the file isn't saved.
 - **model_output : _str, optional_**<br>
-  Name to use if saving the model file to the working directory. If given, the string is used as the file name, '{model_output}.mps'. This is optional, and by default the file isn't saved.
+  Name to use if saving the model file to the working directory. If given, the string is used as the file name, `{model_output}.mps`. This is optional, and by default the file isn't saved.
 - **debug : _bool, optional_**<br>
   Flag which controls whether the solver prints its output to terminal. Default value is `False`.
 
