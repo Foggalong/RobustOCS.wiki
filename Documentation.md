@@ -113,7 +113,8 @@ Name              | Notes
 
 Finally, there are parameters which control how much output the user receives.
 
-Name           | Notes
-:------------- | :----
-`model_output` | Filename to save the model file to, if desired. Uses the [MPS format](https://en.wikipedia.org/wiki/MPS_(format)).
-`debug`        | Boolean which specifies whether to spew output to the terminal.
+Name              | Notes
+:---------------- | :----
+`solution_output` | Filename to save the solution portfolio to, if desired. Uses the CSV format.
+`model_output`    | Filename to save the model file to, if desired. Uses the [MPS format](https://en.wikipedia.org/wiki/MPS_(format)).
+`debug`           | Boolean which specifies whether to spew output to the terminal.
