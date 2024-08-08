@@ -17,7 +17,7 @@ Compute the condition number of a matrix, which can be useful for sensitivity an
 
 ## Returns
 
-- **_float_**
+- **_float_**<br>
   The condition number of the matrix, or the closest approximation using power method if the maximum iteration count was reached.
 
 ## Notes
