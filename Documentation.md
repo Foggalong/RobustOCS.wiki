@@ -70,11 +70,14 @@ from robustocs import utils
 The functions contained are:
 
 - [`check_uncertainty_constraint`](https://github.com/Foggalong/RobustOCS/wiki/check_uncertainty_constraint) : _assess the gap between_ $z$ _and_ $\sqrt{\mathbf{w}^{T}\Omega\mathbf{w}}$ _in the robust problem (see [modelling](https://github.com/Foggalong/RobustOCS/wiki/Modelling#robust-problems))_,
+- [`cond`](https://github.com/Foggalong/RobustOCS/wiki/cond) - _compute the condition number of a matrix_,
+- [`eigmax`](https://github.com/Foggalong/RobustOCS/wiki/eigmax) - _compute the maximum eigenvalue of a matrix_,
 - [`expected_genetic_merit`](https://github.com/Foggalong/RobustOCS/wiki/expected_genetic_merit) : _compute the expected genetic merit,_ $\mathbf{w}^{T}\boldsymbol\mu$,
 - [`group_coancestry`](https://github.com/Foggalong/RobustOCS/wiki/group_coancestry) : _compute the group co-ancestry_, $\mathbf{w}^{T}\Omega\mathbf{w}$,
 - [`group_coancestry_fast`](https://github.com/Foggalong/RobustOCS/wiki/group_coancestry_fast) : _compute the group co-ancestry quicker using solution data_,
 - [`print_compare_solutions`](https://github.com/Foggalong/RobustOCS/wiki/print_compare_solutions) : _formatting for printing two solution alongside each other_,
-- [`solveROCS`](https://github.com/Foggalong/RobustOCS/wiki/solveROCS) : _wrapper for quick-starting RobustOCS_.
+- [`solveROCS`](https://github.com/Foggalong/RobustOCS/wiki/solveROCS) : _wrapper for quick-starting RobustOCS_,
+- [`sparsity`](https://github.com/Foggalong/RobustOCS/wiki/sparsity) : _give the sparsity of a NumPy or SciPy matrix_.
 
 ## Parameters
 
