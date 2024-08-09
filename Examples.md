@@ -56,7 +56,7 @@ import numpy as np
 
 sigma = numpy.eye(4)
 mubar = numpy.array([1, 2, 2, 2])
-sigma = numpy.diagflat([1/9, 1/9, 4, 4])
+omega = numpy.diagflat([1/9, 1/9, 4, 4])
 sires = [0, 2]
 dams  = [1, 3]
 ```
