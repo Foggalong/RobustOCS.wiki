@@ -131,7 +131,7 @@ import robustocs
 import time
 
 # key problem variables loaded from standard format txt files
-sigma, mubar, omega, n = robustocs.load_problem(
+sigma, mubar, omega, n, _, _, _ = robustocs.load_problem(
     "A50.txt",
     "EBV50.txt",
     "S50.txt",
